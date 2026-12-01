@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#64152b" />
+    <meta name="description" content="Luis Valdez's graduation celebration invitation." />
+    <title>Luis Valdez · Graduation</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="invite-shell">
+      <section class="cover" id="top" aria-labelledby="cover-title">
+        <div class="cover-copy">
+          <div class="university-mark" aria-label="Texas A&M University">
+            <img src="assets/tam-horizontal-white.png" alt="Texas A&M University" />
+          </div>
+          <p class="eyebrow">Celebrating Luis's graduation</p>
+          <h1 id="cover-title">A new<br /><em>chapter</em><br />begins.</h1>
+          <div class="rule"></div>
+          <p class="graduate-name">Luis<br />Valdez '26</p>
+          <p class="degree">Texas A&amp;M University</p>
+          <a class="cover-link" href="#details">View invitation <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="cover-photo" role="img" aria-label="Portrait of Luis Valdez in graduation regalia">
+          <div class="photo-frame">
+            <img class="hero-photo" src="assets/door-lean.jpg" alt="Luis Valdez in his graduation regalia" />
+            <p class="photo-note">Texas A&amp;M · Computer Science</p>
+          </div>
+          <p class="cover-year">A&amp;<br /><span>M</span></p>
+        </div>
+      </section>
+
+      <section class="details" id="details" aria-labelledby="details-title">
+        <div class="details-header">
+          <p class="eyebrow">WHOOP!</p>
+          <h2 id="details-title">Come celebrate<br /><em>the graduate.</em></h2>
+          <p class="intro">After years of late nights, big dreams, and a whole lot of determination, Luis is ready to turn the page. Please join us as we celebrate this milestone together.</p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <p class="card-label">The ceremony</p>
+            <h3>December 11<br />7:00 in the evening</h3>
+            <p>Reed Arena<br />730 Olsen Blvd · College Station, TX</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Reed+Arena%2C+730+Olsen+Blvd%2C+College+Station%2C+TX+77843" target="_blank" rel="noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="info-card dark-card">
+            <p class="card-label">The celebration</p>
+            <h3>Graduation party<br />8:30 in the evening</h3>
+            <p>1223 S Ridgefield Cir<br />College Station, TX 77840</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=1223+S+Ridgefield+Cir%2C+College+Station%2C+TX+77840" target="_blank" rel="noreferrer">Open in Google Maps <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+
+        <div class="photo-strip" aria-label="Luis's graduation photos">
+          <img src="assets/walk-side.jpg" alt="Luis walking between the columns at Texas A&M" />
+          <img src="assets/throwing-cap.jpg" alt="Luis throwing his graduation cap" />
+          <img src="assets/gig.jpg" alt="Luis celebrating in his graduation regalia" />
+        </div>
+
+        <div class="rsvp" id="rsvp">
+          <div>
+            <p class="eyebrow">Let us know if you can make it</p>
+            <h2>Will you<br /><em>join us?</em></h2>
+          </div>
+          <form class="rsvp-form" id="rsvp-form" name="graduation-rsvp" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="graduation-rsvp" />
+            <input type="hidden" name="bot-field" />
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" placeholder="First and last name" required />
+            <label for="attendance">Your reply</label>
+            <select id="attendance" name="attendance">
+              <option>Joyfully attending</option>
+              <option>Unable to attend</option>
+            </select>
+            <button type="submit" id="rsvp-submit">Send response <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="form-status" role="status"></p>
+          </form>
+        </div>
+
+        <footer class="footer">
+          <span>Luis Valdez · Texas A&amp;M</span>
+          <a href="#top">Back to top ↑</a>
+        </footer>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
